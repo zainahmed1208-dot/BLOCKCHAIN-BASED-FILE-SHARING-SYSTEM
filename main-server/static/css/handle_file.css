@@ -25,25 +25,21 @@ html,body{
     max-width: 500px;
     max-height: 700px;
 }
-.view-chain{
-    /*float: left;*/
+.view-chain {
+    margin-top: 10px;
     width: 100%;
-    /* margin-right: 5%; */
-    background-color: #14c871;
-    color: white;
-    /*border-bottom-left-radius: 4px;
-    border-top-left-radius: 4px;*/
-    /*padding: 8px 25px;*/
-    padding: 2%;
-    white-space: nowrap;
-    transition: 0.3s;
-    /*font-size: 14px;*/
-    /* display: inline-block; */
-    /*border-left: 1px solid #cdd1d9;
-    border-top: 1px solid #cdd1d9;
-    border-bottom: 1px solid #cdd1d9;*/
-    border: 1px solid #cdd1d9; 
-    text-align: center;
+    background-color: #28a745; /* Green color */
+    color: white; /* Text color */
+    border: none; /* Removes default border */
+    padding: 10px; /* Adds padding */
+    font-size: 16px; /* Font size */
+    border-radius: 5px; /* Rounded corners */
+    cursor: pointer; /* Pointer on hover */
+}
+
+/* Adds hover effect for the button */
+.view-chain:hover {
+    background-color: #218838; /* Slightly darker green on hover */
 }
 .send-btn{
     /*float: left;*/

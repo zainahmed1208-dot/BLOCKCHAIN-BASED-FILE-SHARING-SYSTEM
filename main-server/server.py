@@ -17,6 +17,9 @@ import requests
 
 socketio = SocketIO(app)
 blockchain = Blockchain()
+os.environ['FLASK_ENV'] = 'development'
+
+
 
 def allowed_file(filename):
     return '.' in filename and filename.rsplit('.', 1)[1].lower() in app.config['ALLOWED_EXTENSIONS']
@@ -198,4 +201,7 @@ def handle_disconnect():
     print(request)
 
 if __name__ == '__main__':
-    socketio.run(app, host = '127.0.0.1', port= 5111)
+  socketio.run(app, host = '127.0.0.1', port= 5111)
+app.run()
+    
+    

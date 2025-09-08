@@ -21,6 +21,7 @@ client_ip = app.config['NODE_ADDR']
 connection_status = False
 
 blockchain = Blockchain()
+os.environ['FLASK_ENV'] = 'development'
 
 def allowed_file(filename):
     return '.' in filename and filename.rsplit('.', 1)[1].lower() in app.config['ALLOWED_EXTENSIONS']
